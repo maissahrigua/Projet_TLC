@@ -1,0 +1,11 @@
+program test ;
+var x, y, z : int ;
+Begin
+  readln(x);
+  readln(y);
+  z := x + y * 2;
+  if z > 10 then
+    writeln(z);
+  Endif
+  writeln(x);
+End .

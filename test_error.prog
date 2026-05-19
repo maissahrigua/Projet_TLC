@@ -1,0 +1,5 @@
+program erreur ;
+var x : int ;
+Begin
+  x := y + 1;
+End .
